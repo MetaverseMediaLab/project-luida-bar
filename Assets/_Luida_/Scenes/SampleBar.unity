@@ -688,7 +688,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 14023109}
-  m_Layer: 0
+  m_Layer: 14
   m_Name: Exit
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1040,7 +1040,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 19364758}
-  m_Layer: 0
+  m_Layer: 14
   m_Name: Seat
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5148,7 +5148,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 92055634}
-  m_Layer: 0
+  m_Layer: 14
   m_Name: Exit
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5757,7 +5757,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 103581890}
-  m_Layer: 0
+  m_Layer: 14
   m_Name: Seat
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6494,7 +6494,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   id:
-    value: 0
+    value: 6804677469972946061
   itemName: Chair
   size: {x: 1, y: 2, z: 1}
 --- !u!1001 &123584796
@@ -6669,7 +6669,7 @@ GameObject:
   m_Component:
   - component: {fileID: 124351863}
   - component: {fileID: 124351864}
-  m_Layer: 0
+  m_Layer: 14
   m_Name: OnOff
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7219,56 +7219,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 131645631}
   m_Mesh: {fileID: 4300000, guid: b782047c4d7ff1f488275d37b313c333, type: 2}
---- !u!1 &133106849
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 133106850}
-  - component: {fileID: 133106851}
-  m_Layer: 0
-  m_Name: Title
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &133106850
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 133106849}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0.12, z: -0.06}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 1958352235}
-  m_RootOrder: 3
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &133106851
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 133106849}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 661c45a344104837b0ee4901951c608c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  textMesh: {fileID: 0}
-  text: LUIDA
-  size: 0.36
-  textAnchor: 4
-  textAlignment: 1
-  color: {r: 1, g: 0.84, b: 0.5, a: 1}
 --- !u!1 &133434401
 GameObject:
   m_ObjectHideFlags: 0
@@ -7857,7 +7807,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 141155369}
-  m_Layer: 0
+  m_Layer: 14
   m_Name: Seat
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -8853,7 +8803,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 165494348}
-  m_Layer: 0
+  m_Layer: 14
   m_Name: Seat
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -9252,7 +9202,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   id:
-    value: 0
+    value: 4126676881570262019
   itemName: Chair
   size: {x: 1, y: 2, z: 1}
 --- !u!1 &170983948
@@ -9264,7 +9214,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 170983949}
-  m_Layer: 0
+  m_Layer: 14
   m_Name: Exit
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -9646,7 +9596,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 173727987}
-  m_Layer: 0
+  m_Layer: 14
   m_Name: Seat
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -9955,7 +9905,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   id:
-    value: 0
+    value: 6302258704082390906
   itemName: Chair
   size: {x: 1, y: 2, z: 1}
 --- !u!1 &175611285
@@ -11063,7 +11013,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   id:
-    value: 0
+    value: 17458736901610707268
   itemName: Chair
   size: {x: 1, y: 2, z: 1}
 --- !u!1 &194038904
@@ -11471,89 +11421,6 @@ Transform:
   m_Father: {fileID: 1117517364}
   m_RootOrder: 17
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &198154934
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 198154935}
-  - component: {fileID: 198154937}
-  - component: {fileID: 198154936}
-  m_Layer: 0
-  m_Name: Plank
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 87
-  m_IsActive: 1
---- !u!4 &198154935
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 198154934}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 4.2, y: 1.1, z: 0.1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 1958352235}
-  m_RootOrder: 0
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!23 &198154936
-MeshRenderer:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 198154934}
-  m_Enabled: 1
-  m_CastShadows: 1
-  m_ReceiveShadows: 1
-  m_DynamicOccludee: 1
-  m_StaticShadowCaster: 0
-  m_MotionVectors: 1
-  m_LightProbeUsage: 1
-  m_ReflectionProbeUsage: 1
-  m_RayTracingMode: 2
-  m_RayTraceProcedural: 0
-  m_RenderingLayerMask: 1
-  m_RendererPriority: 0
-  m_Materials:
-  - {fileID: 2100000, guid: 02f0f69994ce7d34a86b5fbb2a3127fe, type: 2}
-  m_StaticBatchInfo:
-    firstSubMesh: 0
-    subMeshCount: 0
-  m_StaticBatchRoot: {fileID: 0}
-  m_ProbeAnchor: {fileID: 0}
-  m_LightProbeVolumeOverride: {fileID: 0}
-  m_ScaleInLightmap: 1
-  m_ReceiveGI: 1
-  m_PreserveUVs: 1
-  m_IgnoreNormalsForChartDetection: 0
-  m_ImportantGI: 0
-  m_StitchLightmapSeams: 1
-  m_SelectedEditorRenderState: 3
-  m_MinimumChartSize: 4
-  m_AutoUVMaxDistance: 0.5
-  m_AutoUVMaxAngle: 89
-  m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
-  m_SortingOrder: 0
-  m_AdditionalVertexStreams: {fileID: 0}
---- !u!33 &198154937
-MeshFilter:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 198154934}
-  m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
 --- !u!1 &198321525
 GameObject:
   m_ObjectHideFlags: 0
@@ -12855,7 +12722,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 227564674}
-  m_Layer: 0
+  m_Layer: 14
   m_Name: Seat
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -14717,7 +14584,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 257703348}
-  m_Layer: 0
+  m_Layer: 14
   m_Name: Exit
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -14832,7 +14699,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 259439706}
-  m_Layer: 0
+  m_Layer: 14
   m_Name: Exit
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -15033,7 +14900,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 261494429}
-  m_Layer: 0
+  m_Layer: 14
   m_Name: Seat
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -20351,7 +20218,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 348634632}
-  m_Layer: 0
+  m_Layer: 14
   m_Name: Exit
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -20669,7 +20536,7 @@ GameObject:
   m_Component:
   - component: {fileID: 351571904}
   - component: {fileID: 351571905}
-  m_Layer: 0
+  m_Layer: 14
   m_Name: OnOff
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -21216,7 +21083,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 358474098}
-  m_Layer: 0
+  m_Layer: 14
   m_Name: Exit
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -22831,7 +22698,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 379398332}
-  m_Layer: 0
+  m_Layer: 14
   m_Name: Seat
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -22977,7 +22844,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   id:
-    value: 0
+    value: 2359096700543456383
   itemName: Chair
   size: {x: 1, y: 2, z: 1}
 --- !u!1 &380681133
@@ -25187,7 +25054,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   id:
-    value: 0
+    value: 17809429426034201504
   itemName: Chair
   size: {x: 1, y: 2, z: 1}
 --- !u!1 &418551171
@@ -25199,7 +25066,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 418551172}
-  m_Layer: 0
+  m_Layer: 14
   m_Name: Seat
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -25843,7 +25710,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   id:
-    value: 0
+    value: 8425594753791314788
   itemName: Chair
   size: {x: 1, y: 2, z: 1}
 --- !u!1001 &427246598
@@ -29613,7 +29480,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   id:
-    value: 0
+    value: 17604117865078784664
   itemName: Chair
   size: {x: 1, y: 2, z: 1}
 --- !u!1001 &484809489
@@ -29876,7 +29743,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 490256323}
-  m_Layer: 0
+  m_Layer: 14
   m_Name: Seat
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -29908,7 +29775,7 @@ GameObject:
   m_Component:
   - component: {fileID: 491584341}
   - component: {fileID: 491584342}
-  m_Layer: 0
+  m_Layer: 14
   m_Name: Hint
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -29943,8 +29810,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   textMesh: {fileID: 0}
-  text: "\u81EA\u5206\u3060\u3051\u306B\u53CD\u6620\nonly for you"
-  size: 0.022
+  text: "\uFF08\u30ED\u30FC\u30AB\u30EB\uFF09"
+  size: 0.026
   textAnchor: 4
   textAlignment: 1
   color: {r: 0.85, g: 0.9, b: 0.88, a: 1}
@@ -30387,7 +30254,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 498548731}
-  m_Layer: 0
+  m_Layer: 14
   m_Name: Seat
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -30972,7 +30839,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 507290642}
-  m_Layer: 0
+  m_Layer: 14
   m_Name: Exit
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -31003,7 +30870,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 508549690}
-  m_Layer: 0
+  m_Layer: 14
   m_Name: Seat
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -32827,7 +32694,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   id:
-    value: 0
+    value: 907072118566190193
   itemName: Chair
   size: {x: 1, y: 2, z: 1}
 --- !u!1001 &539763213
@@ -33284,7 +33151,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 551449564}
-  m_Layer: 0
+  m_Layer: 14
   m_Name: Seat
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -34441,7 +34308,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   id:
-    value: 0
+    value: 17949716837634344236
   itemName: Chair
   size: {x: 1, y: 2, z: 1}
 --- !u!1 &565286055
@@ -34453,7 +34320,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 565286056}
-  m_Layer: 0
+  m_Layer: 14
   m_Name: Exit
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -34655,7 +34522,7 @@ GameObject:
   m_Component:
   - component: {fileID: 568718364}
   - component: {fileID: 568718365}
-  m_Layer: 0
+  m_Layer: 14
   m_Name: Note
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -35366,7 +35233,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 582323935}
-  m_Layer: 0
+  m_Layer: 14
   m_Name: Seat
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -39104,7 +38971,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   id:
-    value: 0
+    value: 11056217575982458042
   itemName: BGM Switch
   size: {x: 1, y: 1, z: 1}
 --- !u!23 &646309512
@@ -39552,7 +39419,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!4 &649327065
 Transform:
@@ -39766,7 +39633,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 650592135}
-  m_Layer: 0
+  m_Layer: 14
   m_Name: Exit
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -40166,7 +40033,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 658959289}
-  m_Layer: 0
+  m_Layer: 14
   m_Name: Texts
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -40349,7 +40216,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 666709160}
-  m_Layer: 0
+  m_Layer: 14
   m_Name: Exit
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -40546,7 +40413,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 668345261}
-  m_Layer: 0
+  m_Layer: 14
   m_Name: Seat
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -41575,7 +41442,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   id:
-    value: 0
+    value: 2010611774104476429
   itemName: Chair
   size: {x: 1, y: 2, z: 1}
 --- !u!1 &679933923
@@ -42839,7 +42706,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   id:
-    value: 0
+    value: 7573547522787820806
   itemName: Chair
   size: {x: 1, y: 2, z: 1}
 --- !u!1001 &696728633
@@ -44590,7 +44457,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 723381038}
-  m_Layer: 0
+  m_Layer: 14
   m_Name: Exit
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -47845,7 +47712,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 770158950}
-  m_Layer: 0
+  m_Layer: 14
   m_Name: Seat
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -49004,7 +48871,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   id:
-    value: 0
+    value: 9976933940949708988
   itemName: Chair
   size: {x: 1, y: 2, z: 1}
 --- !u!1001 &792796913
@@ -49131,7 +48998,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   id:
-    value: 0
+    value: 1346786893451142379
   itemName: Chair
   size: {x: 1, y: 2, z: 1}
 --- !u!1 &793025112
@@ -49515,7 +49382,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 800997649}
-  m_Layer: 0
+  m_Layer: 14
   m_Name: Exit
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -50288,7 +50155,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 815435346}
-  m_Layer: 0
+  m_Layer: 14
   m_Name: Exit
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -50677,7 +50544,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 821297557}
-  m_Layer: 0
+  m_Layer: 14
   m_Name: Exit
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -51520,7 +51387,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   id:
-    value: 0
+    value: 17805428949574536769
   itemName: Chair
   size: {x: 1, y: 2, z: 1}
 --- !u!1 &832577496
@@ -51877,23 +51744,23 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 422294, guid: 01d6a3a6bac905f4a8f6346d24cf68f7, type: 3}
       propertyPath: m_LocalScale.x
-      value: 0.85
+      value: 0.7
       objectReference: {fileID: 0}
     - target: {fileID: 422294, guid: 01d6a3a6bac905f4a8f6346d24cf68f7, type: 3}
       propertyPath: m_LocalScale.y
-      value: 0.85
+      value: 0.7
       objectReference: {fileID: 0}
     - target: {fileID: 422294, guid: 01d6a3a6bac905f4a8f6346d24cf68f7, type: 3}
       propertyPath: m_LocalScale.z
-      value: 0.85
+      value: 0.7
       objectReference: {fileID: 0}
     - target: {fileID: 422294, guid: 01d6a3a6bac905f4a8f6346d24cf68f7, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 5
+      value: 5.35
       objectReference: {fileID: 0}
     - target: {fileID: 422294, guid: 01d6a3a6bac905f4a8f6346d24cf68f7, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 5.6
+      value: 5.5
       objectReference: {fileID: 0}
     - target: {fileID: 422294, guid: 01d6a3a6bac905f4a8f6346d24cf68f7, type: 3}
       propertyPath: m_LocalPosition.z
@@ -51944,7 +51811,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 838685081}
-  m_Layer: 0
+  m_Layer: 14
   m_Name: Seat
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -53645,7 +53512,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   id:
-    value: 0
+    value: 8893623984026694690
   itemName: Chair
   size: {x: 1, y: 2, z: 1}
 --- !u!1001 &858755445
@@ -53940,7 +53807,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   id:
-    value: 0
+    value: 17050796988224954371
   itemName: Chair
   size: {x: 1, y: 2, z: 1}
 --- !u!1 &861773197
@@ -53952,7 +53819,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 861773198}
-  m_Layer: 0
+  m_Layer: 14
   m_Name: Seat
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -53983,7 +53850,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 862425354}
-  m_Layer: 0
+  m_Layer: 14
   m_Name: Exit
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -54263,7 +54130,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 868300821}
-  m_Layer: 0
+  m_Layer: 14
   m_Name: Exit
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -54403,7 +54270,7 @@ Transform:
   - {fileID: 1043162487}
   - {fileID: 361449983}
   m_Father: {fileID: 1914130260}
-  m_RootOrder: 6
+  m_RootOrder: 5
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &871332209
 GameObject:
@@ -54905,7 +54772,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 878130563}
-  m_Layer: 0
+  m_Layer: 14
   m_Name: Exit
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -58010,7 +57877,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   id:
-    value: 0
+    value: 15504670837966956365
   itemName: Chair
   size: {x: 1, y: 2, z: 1}
 --- !u!1001 &940699029
@@ -58980,7 +58847,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 951501435}
-  m_Layer: 0
+  m_Layer: 14
   m_Name: Exit
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -61176,7 +61043,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 995074956}
-  m_Layer: 0
+  m_Layer: 14
   m_Name: Exit
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -61584,7 +61451,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   id:
-    value: 0
+    value: 5145395654173541045
   itemName: Chair
   size: {x: 1, y: 2, z: 1}
 --- !u!1 &1001535542
@@ -63306,7 +63173,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1033341609}
-  m_Layer: 0
+  m_Layer: 14
   m_Name: Exit
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -64752,7 +64619,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   id:
-    value: 0
+    value: 13017724314484543839
   itemName: Chair
   size: {x: 1, y: 2, z: 1}
 --- !u!1 &1060483967
@@ -65334,7 +65201,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1068396070}
-  m_Layer: 0
+  m_Layer: 14
   m_Name: Seat
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -66825,7 +66692,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1093967037}
-  m_Layer: 0
+  m_Layer: 14
   m_Name: Seat
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -68453,7 +68320,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1121039374}
-  m_Layer: 0
+  m_Layer: 14
   m_Name: Seat
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -68735,7 +68602,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1127946577}
-  m_Layer: 0
+  m_Layer: 14
   m_Name: Seat
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -70289,89 +70156,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1153222627}
   m_Mesh: {fileID: 4300000, guid: 0ab27d30873c81e41819191798526f20, type: 2}
---- !u!1 &1153825387
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1153825388}
-  - component: {fileID: 1153825390}
-  - component: {fileID: 1153825389}
-  m_Layer: 0
-  m_Name: Cap
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 85
-  m_IsActive: 1
---- !u!4 &1153825388
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1153825387}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 2.15, y: 0, z: 0}
-  m_LocalScale: {x: 0.14, y: 1.2, z: 0.14}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 1958352235}
-  m_RootOrder: 2
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!23 &1153825389
-MeshRenderer:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1153825387}
-  m_Enabled: 1
-  m_CastShadows: 1
-  m_ReceiveShadows: 1
-  m_DynamicOccludee: 1
-  m_StaticShadowCaster: 0
-  m_MotionVectors: 1
-  m_LightProbeUsage: 1
-  m_ReflectionProbeUsage: 1
-  m_RayTracingMode: 2
-  m_RayTraceProcedural: 0
-  m_RenderingLayerMask: 1
-  m_RendererPriority: 0
-  m_Materials:
-  - {fileID: 2100000, guid: 92c80c0d26945b34a9d0c7d295afeb60, type: 2}
-  m_StaticBatchInfo:
-    firstSubMesh: 0
-    subMeshCount: 0
-  m_StaticBatchRoot: {fileID: 0}
-  m_ProbeAnchor: {fileID: 0}
-  m_LightProbeVolumeOverride: {fileID: 0}
-  m_ScaleInLightmap: 1
-  m_ReceiveGI: 2
-  m_PreserveUVs: 1
-  m_IgnoreNormalsForChartDetection: 0
-  m_ImportantGI: 0
-  m_StitchLightmapSeams: 1
-  m_SelectedEditorRenderState: 3
-  m_MinimumChartSize: 4
-  m_AutoUVMaxDistance: 0.5
-  m_AutoUVMaxAngle: 89
-  m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
-  m_SortingOrder: 0
-  m_AdditionalVertexStreams: {fileID: 0}
---- !u!33 &1153825390
-MeshFilter:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1153825387}
-  m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
 --- !u!1001 &1155010869
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -71386,7 +71170,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   id:
-    value: 0
+    value: 1523452135169841044
   itemName: Chair
   size: {x: 1, y: 2, z: 1}
 --- !u!1001 &1163395911
@@ -72086,7 +71870,7 @@ Transform:
   - {fileID: 1795565183}
   - {fileID: 1634530974}
   m_Father: {fileID: 1914130260}
-  m_RootOrder: 3
+  m_RootOrder: 2
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1167279477
 GameObject:
@@ -72536,89 +72320,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1172844556}
   m_Mesh: {fileID: 4300000, guid: b782047c4d7ff1f488275d37b313c333, type: 2}
---- !u!1 &1175204238
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1175204239}
-  - component: {fileID: 1175204241}
-  - component: {fileID: 1175204240}
-  m_Layer: 0
-  m_Name: Cap
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 85
-  m_IsActive: 1
---- !u!4 &1175204239
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1175204238}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -2.15, y: 0, z: 0}
-  m_LocalScale: {x: 0.14, y: 1.2, z: 0.14}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 1958352235}
-  m_RootOrder: 1
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!23 &1175204240
-MeshRenderer:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1175204238}
-  m_Enabled: 1
-  m_CastShadows: 1
-  m_ReceiveShadows: 1
-  m_DynamicOccludee: 1
-  m_StaticShadowCaster: 0
-  m_MotionVectors: 1
-  m_LightProbeUsage: 1
-  m_ReflectionProbeUsage: 1
-  m_RayTracingMode: 2
-  m_RayTraceProcedural: 0
-  m_RenderingLayerMask: 1
-  m_RendererPriority: 0
-  m_Materials:
-  - {fileID: 2100000, guid: 92c80c0d26945b34a9d0c7d295afeb60, type: 2}
-  m_StaticBatchInfo:
-    firstSubMesh: 0
-    subMeshCount: 0
-  m_StaticBatchRoot: {fileID: 0}
-  m_ProbeAnchor: {fileID: 0}
-  m_LightProbeVolumeOverride: {fileID: 0}
-  m_ScaleInLightmap: 1
-  m_ReceiveGI: 2
-  m_PreserveUVs: 1
-  m_IgnoreNormalsForChartDetection: 0
-  m_ImportantGI: 0
-  m_StitchLightmapSeams: 1
-  m_SelectedEditorRenderState: 3
-  m_MinimumChartSize: 4
-  m_AutoUVMaxDistance: 0.5
-  m_AutoUVMaxAngle: 89
-  m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
-  m_SortingOrder: 0
-  m_AdditionalVertexStreams: {fileID: 0}
---- !u!33 &1175204241
-MeshFilter:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1175204238}
-  m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
 --- !u!1001 &1177184875
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -73185,7 +72886,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1187161912}
-  m_Layer: 0
+  m_Layer: 14
   m_Name: Exit
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -73738,7 +73439,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1196755122}
-  m_Layer: 0
+  m_Layer: 14
   m_Name: Seat
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -73852,7 +73553,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1199683494}
-  m_Layer: 0
+  m_Layer: 14
   m_Name: Seat
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -74469,7 +74170,7 @@ Transform:
   - {fileID: 1407822328}
   - {fileID: 1160172552}
   m_Father: {fileID: 1914130260}
-  m_RootOrder: 2
+  m_RootOrder: 1
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1205212702
 GameObject:
@@ -77417,56 +77118,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1239288953}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
---- !u!1 &1239453140
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1239453141}
-  - component: {fileID: 1239453142}
-  m_Layer: 0
-  m_Name: Sub
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &1239453141
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1239453140}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: -0.36, z: -0.06}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 1958352235}
-  m_RootOrder: 4
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &1239453142
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1239453140}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 661c45a344104837b0ee4901951c608c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  textMesh: {fileID: 0}
-  text: Large-scale Unified Infrastructure for Digital Assessments
-  size: 0.045
-  textAnchor: 4
-  textAlignment: 1
-  color: {r: 0.95, g: 0.85, b: 0.65, a: 1}
 --- !u!1 &1239836575
 GameObject:
   m_ObjectHideFlags: 0
@@ -79595,7 +79246,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1266530052}
-  m_Layer: 0
+  m_Layer: 14
   m_Name: Seat
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -80221,7 +79872,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1279275022}
-  m_Layer: 0
+  m_Layer: 14
   m_Name: Exit
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -81276,7 +80927,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1303809087}
-  m_Layer: 0
+  m_Layer: 14
   m_Name: Seat
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -81790,7 +81441,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   id:
-    value: 0
+    value: 18404296452857484895
   itemName: Chair
   size: {x: 1, y: 2, z: 1}
 --- !u!1 &1306890739
@@ -83999,7 +83650,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   id:
-    value: 0
+    value: 18384876650920336609
   itemName: Chair
   size: {x: 1, y: 2, z: 1}
 --- !u!1 &1350697101
@@ -84373,7 +84024,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1360191144}
-  m_Layer: 0
+  m_Layer: 14
   m_Name: Seat
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -84883,7 +84534,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   id:
-    value: 0
+    value: 871972548197694024
   itemName: Chair
   size: {x: 1, y: 2, z: 1}
 --- !u!1 &1376140308
@@ -84895,7 +84546,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1376140309}
-  m_Layer: 0
+  m_Layer: 14
   m_Name: Seat
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -85410,7 +85061,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   id:
-    value: 0
+    value: 9563151676000354680
   itemName: Chair
   size: {x: 1, y: 2, z: 1}
 --- !u!1 &1385469257
@@ -85771,7 +85422,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   id:
-    value: 0
+    value: 3194789726210653823
   itemName: Chair
   size: {x: 1, y: 2, z: 1}
 --- !u!1 &1391778911
@@ -86178,7 +85829,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   id:
-    value: 0
+    value: 643160532641760232
   itemName: Chair
   size: {x: 1, y: 2, z: 1}
 --- !u!1 &1394737122
@@ -86486,7 +86137,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1400188400}
-  m_Layer: 0
+  m_Layer: 14
   m_Name: Exit
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -87181,7 +86832,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   id:
-    value: 0
+    value: 1886044208565728106
   itemName: Chair
   size: {x: 1, y: 2, z: 1}
 --- !u!1001 &1407822327
@@ -87387,7 +87038,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   id:
-    value: 0
+    value: 1918685586399294909
   itemName: Chair
   size: {x: 1, y: 2, z: 1}
 --- !u!1 &1408630895
@@ -87794,8 +87445,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1413364006}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 4.09, y: 4.55, z: -15.53}
-  m_LocalScale: {x: 0.18, y: 4.86, z: 0.12}
+  m_LocalPosition: {x: 4.59, y: 3.73125, z: -15.53}
+  m_LocalScale: {x: 0.18, y: 5.4225, z: 0.12}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1181563394}
@@ -88044,7 +87695,7 @@ PrefabInstance:
     - target: {fileID: 224099626354116018, guid: d08673899800f954d872ca391d26b4b2,
         type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 7.55
+      value: 7.05
       objectReference: {fileID: 0}
     - target: {fileID: 224099626354116018, guid: d08673899800f954d872ca391d26b4b2,
         type: 3}
@@ -88577,7 +88228,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1420608661}
-  m_Layer: 0
+  m_Layer: 14
   m_Name: Seat
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -88723,7 +88374,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   id:
-    value: 0
+    value: 912510343175880451
   itemName: Chair
   size: {x: 1, y: 2, z: 1}
 --- !u!1001 &1424989773
@@ -89523,7 +89174,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1443859824}
-  m_Layer: 0
+  m_Layer: 14
   m_Name: Exit
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -90287,7 +89938,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   id:
-    value: 0
+    value: 8918124634218232315
   itemName: Chair
   size: {x: 1, y: 2, z: 1}
 --- !u!1001 &1459181923
@@ -90414,7 +90065,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   id:
-    value: 0
+    value: 8674122489256712596
   itemName: Chair
   size: {x: 1, y: 2, z: 1}
 --- !u!1 &1459754550
@@ -91712,7 +91363,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1478436071}
-  m_Layer: 0
+  m_Layer: 14
   m_Name: Seat
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -92028,7 +91679,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1481136456}
-  m_Layer: 0
+  m_Layer: 14
   m_Name: Seat
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -92377,7 +92028,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1487474599}
-  m_Layer: 0
+  m_Layer: 14
   m_Name: Seat
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -92531,7 +92182,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 87
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!4 &1489999655
 Transform:
@@ -92541,7 +92192,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1489999654}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: -0.5, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -92805,7 +92456,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1492193054}
-  m_Layer: 0
+  m_Layer: 14
   m_Name: Exit
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -93428,7 +93079,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1505477791}
-  m_Layer: 0
+  m_Layer: 14
   m_Name: Exit
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -93657,7 +93308,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   id:
-    value: 0
+    value: 15875191630570540185
   itemName: Chair
   size: {x: 1, y: 2, z: 1}
 --- !u!1 &1511302841
@@ -93787,7 +93438,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1513037238}
-  m_Layer: 0
+  m_Layer: 14
   m_Name: Exit
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -94229,7 +93880,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1519729806}
-  m_Layer: 0
+  m_Layer: 14
   m_Name: Seat
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -94458,7 +94109,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   id:
-    value: 0
+    value: 13118585010389311850
   itemName: Chair
   size: {x: 1, y: 2, z: 1}
 --- !u!1001 &1524660037
@@ -95631,7 +95282,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1542640652}
   - component: {fileID: 1542640653}
-  m_Layer: 0
+  m_Layer: 14
   m_Name: Note
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -95929,7 +95580,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1550553101}
-  m_Layer: 0
+  m_Layer: 14
   m_Name: Exit
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -96287,8 +95938,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   textMesh: {fileID: 0}
-  text: "LUIDA \u9152\u5834  ~ Tavern ~"
-  size: 0.13
+  text: "LUIDA \u5B9F\u9A13\u53C2\u52A0\u8005\u52DF\u96C6\u306E\u9152\u5834"
+  size: 0.12
   textAnchor: 4
   textAlignment: 1
   color: {r: 1, g: 0.85, b: 0.5, a: 1}
@@ -97360,7 +97011,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   id:
-    value: 0
+    value: 12667368097208626584
   itemName: BGM Switch
   size: {x: 1, y: 1, z: 1}
 --- !u!23 &1571435107
@@ -97435,7 +97086,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1572375074}
-  m_Layer: 0
+  m_Layer: 14
   m_Name: Seat
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -97639,7 +97290,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 87
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!4 &1575814573
 Transform:
@@ -98856,8 +98507,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1590636134}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 2.2100003, z: -15.53}
-  m_LocalScale: {x: 8.36, y: 0.18, z: 0.12}
+  m_LocalPosition: {x: 0, y: 1.11, z: -15.53}
+  m_LocalScale: {x: 9.36, y: 0.18, z: 0.12}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1181563394}
@@ -99154,7 +98805,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   id:
-    value: 0
+    value: 3259927603638941730
   itemName: Chair
   size: {x: 1, y: 2, z: 1}
 --- !u!1001 &1593150837
@@ -99635,23 +99286,23 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 422294, guid: 01d6a3a6bac905f4a8f6346d24cf68f7, type: 3}
       propertyPath: m_LocalScale.x
-      value: 0.85
+      value: 0.7
       objectReference: {fileID: 0}
     - target: {fileID: 422294, guid: 01d6a3a6bac905f4a8f6346d24cf68f7, type: 3}
       propertyPath: m_LocalScale.y
-      value: 0.85
+      value: 0.7
       objectReference: {fileID: 0}
     - target: {fileID: 422294, guid: 01d6a3a6bac905f4a8f6346d24cf68f7, type: 3}
       propertyPath: m_LocalScale.z
-      value: 0.85
+      value: 0.7
       objectReference: {fileID: 0}
     - target: {fileID: 422294, guid: 01d6a3a6bac905f4a8f6346d24cf68f7, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -5
+      value: -5.35
       objectReference: {fileID: 0}
     - target: {fileID: 422294, guid: 01d6a3a6bac905f4a8f6346d24cf68f7, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 5.6
+      value: 5.5
       objectReference: {fileID: 0}
     - target: {fileID: 422294, guid: 01d6a3a6bac905f4a8f6346d24cf68f7, type: 3}
       propertyPath: m_LocalPosition.z
@@ -100101,7 +99752,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   id:
-    value: 0
+    value: 13487091725159457486
   itemName: Chair
   size: {x: 1, y: 2, z: 1}
 --- !u!1001 &1610547674
@@ -100228,7 +99879,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   id:
-    value: 0
+    value: 11786856289624648477
   itemName: Chair
   size: {x: 1, y: 2, z: 1}
 --- !u!1001 &1613049392
@@ -100398,7 +100049,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1614498621}
-  m_Layer: 0
+  m_Layer: 14
   m_Name: Texts
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -101231,7 +100882,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   id:
-    value: 0
+    value: 9882368025496644158
   itemName: Chair
   size: {x: 1, y: 2, z: 1}
 --- !u!1 &1637221831
@@ -101510,8 +101161,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1640726742}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 4.55, z: -15.6}
-  m_LocalScale: {x: 8.36, y: 4.86, z: 0.04}
+  m_LocalPosition: {x: 0, y: 3.73125, z: -15.6}
+  m_LocalScale: {x: 9.36, y: 5.4225, z: 0.04}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1181563394}
@@ -102292,7 +101943,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1657986303}
-  m_Layer: 0
+  m_Layer: 14
   m_Name: Exit
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -103127,8 +102778,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1673517145}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 6.8900003, z: -15.53}
-  m_LocalScale: {x: 8.36, y: 0.18, z: 0.12}
+  m_LocalPosition: {x: 0, y: 6.3525, z: -15.53}
+  m_LocalScale: {x: 9.36, y: 0.18, z: 0.12}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1181563394}
@@ -103609,7 +103260,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1679945883}
-  m_Layer: 0
+  m_Layer: 14
   m_Name: Seat
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -104336,7 +103987,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1698149731}
-  m_Layer: 0
+  m_Layer: 14
   m_Name: Exit
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -106313,7 +105964,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   id:
-    value: 0
+    value: 5300243254829426722
   itemName: LUIDA Web Link
   size: {x: 2, y: 1, z: 1}
 --- !u!23 &1713823914
@@ -106830,7 +106481,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1731927259}
-  m_Layer: 0
+  m_Layer: 14
   m_Name: Seat
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -107675,7 +107326,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   id:
-    value: 0
+    value: 17920691880713598531
   itemName: Chair
   size: {x: 1, y: 2, z: 1}
 --- !u!1001 &1747365409
@@ -107975,7 +107626,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1754655233}
-  m_Layer: 0
+  m_Layer: 14
   m_Name: Seat
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -114406,7 +114057,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1776771960}
-  m_Layer: 0
+  m_Layer: 14
   m_Name: Exit
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -115009,7 +114660,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1791475069}
-  m_Layer: 0
+  m_Layer: 14
   m_Name: Exit
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -115149,7 +114800,7 @@ Transform:
   - {fileID: 1501039723}
   - {fileID: 1814848107}
   m_Father: {fileID: 1914130260}
-  m_RootOrder: 4
+  m_RootOrder: 3
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &1794368942
 PrefabInstance:
@@ -116277,7 +115928,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1805045764}
-  m_Layer: 0
+  m_Layer: 14
   m_Name: Seat
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -116391,7 +116042,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1806612385}
-  m_Layer: 0
+  m_Layer: 14
   m_Name: Exit
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -116852,7 +116503,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1819895757}
-  m_Layer: 0
+  m_Layer: 14
   m_Name: Seat
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -117758,7 +117409,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1829209542}
-  m_Layer: 0
+  m_Layer: 14
   m_Name: Exit
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -117948,7 +117599,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1833575471}
-  m_Layer: 0
+  m_Layer: 14
   m_Name: Exit
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -119431,7 +119082,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1849754607}
-  m_Layer: 0
+  m_Layer: 14
   m_Name: Seat
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -119462,7 +119113,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1850451194}
-  m_Layer: 0
+  m_Layer: 14
   m_Name: Exit
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -121605,7 +121256,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1888538087}
-  m_Layer: 0
+  m_Layer: 14
   m_Name: Exit
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -122001,7 +121652,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   id:
-    value: 0
+    value: 13953466693644337208
   itemName: Chair
   size: {x: 1, y: 2, z: 1}
 --- !u!1 &1893570141
@@ -123213,7 +122864,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   textMesh: {fileID: 0}
-  text: "\u25B6 LUIDA \u516C\u5F0F\u30B5\u30A4\u30C8\u3092\u958B\u304F"
+  text: "\u5B9F\u9A13\u8005\u5411\u3051 LUIDA \u516C\u5F0F\u30B5\u30A4\u30C8"
   size: 0.055
   textAnchor: 4
   textAlignment: 1
@@ -123447,7 +123098,6 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1235499794}
-  - {fileID: 1958352235}
   - {fileID: 1204330614}
   - {fileID: 1167118137}
   - {fileID: 1792255789}
@@ -123848,7 +123498,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 87
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!4 &1924896460
 Transform:
@@ -125426,42 +125076,6 @@ Transform:
   m_Father: {fileID: 1478694568}
   m_RootOrder: 91
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &1958352234
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1958352235}
-  m_Layer: 0
-  m_Name: LuidaSign
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &1958352235
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1958352234}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 5, z: 2.1399999}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children:
-  - {fileID: 198154935}
-  - {fileID: 1175204239}
-  - {fileID: 1153825388}
-  - {fileID: 133106850}
-  - {fileID: 1239453141}
-  m_Father: {fileID: 1914130260}
-  m_RootOrder: 1
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &1958552387
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -125726,7 +125340,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1959401459}
-  m_Layer: 0
+  m_Layer: 14
   m_Name: Seat
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -125854,7 +125468,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1963191724}
-  m_Layer: 0
+  m_Layer: 14
   m_Name: Seat
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -126412,7 +126026,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   id:
-    value: 0
+    value: 1166269327007145679
   itemName: Chair
   size: {x: 1, y: 2, z: 1}
 --- !u!1001 &1968793699
@@ -126907,7 +126521,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   id:
-    value: 0
+    value: 15171874863644244734
   itemName: Chair
   size: {x: 1, y: 2, z: 1}
 --- !u!1001 &1975388512
@@ -127244,7 +126858,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1979055390}
-  m_Layer: 0
+  m_Layer: 14
   m_Name: Exit
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -127532,11 +127146,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4591896119177410, guid: 99c8c3ee952221949af9221e736930fe, type: 3}
       propertyPath: m_LocalScale.x
-      value: 8
+      value: 9
       objectReference: {fileID: 0}
     - target: {fileID: 4591896119177410, guid: 99c8c3ee952221949af9221e736930fe, type: 3}
       propertyPath: m_LocalScale.y
-      value: 4.5
+      value: 5.0625
       objectReference: {fileID: 0}
     - target: {fileID: 4591896119177410, guid: 99c8c3ee952221949af9221e736930fe, type: 3}
       propertyPath: m_LocalPosition.x
@@ -127544,7 +127158,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4591896119177410, guid: 99c8c3ee952221949af9221e736930fe, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 4.55
+      value: 3.73125
       objectReference: {fileID: 0}
     - target: {fileID: 4591896119177410, guid: 99c8c3ee952221949af9221e736930fe, type: 3}
       propertyPath: m_LocalPosition.z
@@ -127595,7 +127209,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1986103654}
-  m_Layer: 0
+  m_Layer: 14
   m_Name: Exit
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -128039,7 +127653,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1993198117}
-  m_Layer: 0
+  m_Layer: 14
   m_Name: Seat
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -128469,7 +128083,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1997978461}
-  m_Layer: 0
+  m_Layer: 14
   m_Name: Seat
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -129612,7 +129226,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2008838700}
-  m_Layer: 0
+  m_Layer: 14
   m_Name: Exit
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -130851,7 +130465,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   id:
-    value: 0
+    value: 7897748951513696038
   itemName: Chair
   size: {x: 1, y: 2, z: 1}
 --- !u!1001 &2027201910
@@ -131220,7 +130834,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   id:
-    value: 0
+    value: 4529734919335728593
   itemName: Chair
   size: {x: 1, y: 2, z: 1}
 --- !u!1 &2029843881
@@ -131869,7 +131483,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2041000232}
-  m_Layer: 0
+  m_Layer: 14
   m_Name: Seat
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -132285,8 +131899,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2048778404}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -4.09, y: 4.55, z: -15.53}
-  m_LocalScale: {x: 0.18, y: 4.86, z: 0.12}
+  m_LocalPosition: {x: -4.59, y: 3.73125, z: -15.53}
+  m_LocalScale: {x: 0.18, y: 5.4225, z: 0.12}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1181563394}
@@ -133659,7 +133273,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2072976663}
-  m_Layer: 0
+  m_Layer: 14
   m_Name: Exit
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -134006,7 +133620,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   id:
-    value: 0
+    value: 3380427288600571743
   itemName: Chair
   size: {x: 1, y: 2, z: 1}
 --- !u!1 &2077751091
@@ -134268,7 +133882,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2079842422}
-  m_Layer: 0
+  m_Layer: 14
   m_Name: Exit
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -135126,7 +134740,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2093080683}
-  m_Layer: 0
+  m_Layer: 14
   m_Name: Seat
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -135272,7 +134886,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   id:
-    value: 0
+    value: 12860543134643904814
   itemName: Chair
   size: {x: 1, y: 2, z: 1}
 --- !u!1 &2096135901
@@ -135787,7 +135401,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2103566435}
-  m_Layer: 0
+  m_Layer: 14
   m_Name: Exit
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -135920,7 +135534,7 @@ Transform:
   - {fileID: 1756719431}
   - {fileID: 1292348845}
   m_Father: {fileID: 1914130260}
-  m_RootOrder: 5
+  m_RootOrder: 4
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &2104638734
 GameObject:
@@ -136427,7 +136041,7 @@ GameObject:
   m_Component:
   - component: {fileID: 2109172199}
   - component: {fileID: 2109172200}
-  m_Layer: 0
+  m_Layer: 14
   m_Name: Hint
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -136462,8 +136076,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   textMesh: {fileID: 0}
-  text: "\u81EA\u5206\u3060\u3051\u306B\u53CD\u6620\nonly for you"
-  size: 0.022
+  text: "\uFF08\u30ED\u30FC\u30AB\u30EB\uFF09"
+  size: 0.026
   textAnchor: 4
   textAlignment: 1
   color: {r: 0.85, g: 0.9, b: 0.88, a: 1}
@@ -136476,7 +136090,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2110478166}
-  m_Layer: 0
+  m_Layer: 14
   m_Name: Exit
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -136953,7 +136567,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2116638484}
-  m_Layer: 0
+  m_Layer: 14
   m_Name: Exit
   m_TagString: Untagged
   m_Icon: {fileID: 0}
